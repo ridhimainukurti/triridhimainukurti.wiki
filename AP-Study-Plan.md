@@ -3,6 +3,7 @@
 # **Week 1**
 
 | Units | Notes |
+| ------ | ----- |
 | Unit 1 | [Link]() | 
 | Unit 2 | [Link]() |
 | Unit 3 | [Link]() |  
