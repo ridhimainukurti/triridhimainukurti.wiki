@@ -27,7 +27,7 @@ Grammar and spelling counts!
 
 # Unit 2: Using Objects 
 
-## **1.2 - Variables and Data Types**
+# **1.2 - Variables and Data Types**
 * Java is an object oriented programming language 
 * Class: define new data types or create blueprints for objects
 * Object: created from class or instance of class
