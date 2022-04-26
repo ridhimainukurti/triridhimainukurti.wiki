@@ -1,6 +1,6 @@
-Unit 1: Primitive Types
+# Unit 1: Primitive Types
 
-# **1.1 - Why Programming? Why Java?**
+## **1.1 - Why Programming? Why Java?**
 ![image](https://user-images.githubusercontent.com/45546576/165130295-c084af0b-34f0-41e8-a292-49e8793eaa39.png)
 * Green Box - block comments: when program is complies it will ignore the text in between the comment notation 
 * Blue Box - class declaration: it identifies the name, the start, and the end of the class
@@ -25,9 +25,9 @@ Grammar and spelling counts!
 * Variable: holds a value (numbers, letters, characters)
 ![image](https://user-images.githubusercontent.com/45546576/165209059-b593d150-5300-4dfc-8d3b-0db311a046de.png)
 
-Unit 2: Using Objects 
+# Unit 2: Using Objects 
 
-# **1.2 - Variables and Data Types**
+## **1.2 - Variables and Data Types**
 * Java is an object oriented programming language 
 * Class: define new data types or create blueprints for objects
 * Object: created from class or instance of class
@@ -50,9 +50,9 @@ Unit 2: Using Objects
 * Methods overloaded when there are multiple with the same name but different signatures 
 * Methods can have multiple methods different parameters
 
-Unit 3: If Statements 
+# Unit 3: If Statements 
 
-# **3.2 If statements and Control Flow**
+## **3.2 If statements and Control Flow**
 * Conditional statements → branching of logical processes
 * Also interrupt sequential execution of statements 
 * If statements → flow of control with the use of different statement 
